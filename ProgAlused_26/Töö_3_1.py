@@ -59,12 +59,14 @@ while True:
                 N = int(input("Sisesta arv N > 0: "))
                 if N > 0: break
             summa = 0
+            kokku=""
             for i in range(N):
                 arv = float(input(f"{i + 1}. arv: "))
+                kokku+=f"{arv}, "
                 if arv < 0:
                     summa += arv
             print("Negatiivsete arvude summa:", summa)
-
+            print("Sisestatud arvud olid:\n",kokku)
         except ValueError:
             print("Palun sisesta kehtiv täisarv.")
     elif valik == '6':
